@@ -1,0 +1,32 @@
+{
+  "id": "exoframe",
+  "name": "ExoFrame",
+  "version": "0.1.0",
+  "description": "Minimal executable-task framework plugin bridge for OpenClaw.",
+  "configSchema": {
+    "type": "object",
+    "properties": {
+      "workspaceRoot": {
+        "type": "string",
+        "description": "Runtime workspace root path"
+      },
+      "defaultMode": {
+        "type": "string",
+        "enum": [
+          "draft",
+          "execute",
+          "review"
+        ],
+        "default": "execute"
+      },
+      "allowWrite": {
+        "type": "boolean",
+        "default": false
+      }
+    },
+    "required": [
+      "workspaceRoot"
+    ],
+    "additionalProperties": true
+  }
+}

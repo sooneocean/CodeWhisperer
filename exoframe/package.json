@@ -1,0 +1,21 @@
+{
+  "name": "exoframe",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=22.16"
+  },
+  "scripts": {
+    "build": "node ./scripts/build.mjs",
+    "dev": "npm run build --workspaces --if-present -- --watch",
+    "typecheck": "npm run build --workspaces --if-present -- --noEmit",
+    "plugin:pack": "node ./scripts/pack-plugin.mjs",
+    "plugin:link": "openclaw plugins install -l ./packages/openclaw-plugin"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.2"
+  }
+}
