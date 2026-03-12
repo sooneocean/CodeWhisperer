@@ -1,0 +1,17 @@
+{
+  "task": "建立最小可行的 OpenClaw plugin 與執行流程",
+  "context": {
+    "workspaceRoot": "/workspace/example",
+    "defaultMode": "execute"
+  },
+  "constraints": [
+    "先能編譯與打包",
+    "避免依賴未確認的 SDK 型別"
+  ],
+  "files": [
+    "package.json",
+    "openclaw.plugin.json",
+    "src/index.ts"
+  ],
+  "mode": "draft"
+}
